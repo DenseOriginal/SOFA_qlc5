@@ -1,0 +1,3089 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Workspace>
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>5.3.1</Version>
+  <Author>Anders</Author>
+ </Creator>
+ <Engine Autostart="111">
+  <InputOutputMap>
+   <BeatGenerator BeatType="Audio" BPM="140"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A80146" Password=""/>
+   <Universe Name="Universe 1" ID="0">
+    <Input Plugin="MIDI" Name="Midi Through Port-0" UID="3584" Line="0"/>
+    <Output Plugin="DMX USB" Name="FT232R USB UART (S/N: A50285BI)" UID="" Line="0">
+     <PluginParameters UniverseChannels="76"/>
+    </Output>
+   </Universe>
+   <Universe Name="Universe 2" ID="1">
+    <Output Plugin="E1.31" Name="127.0.0.1" UID="" Line="2"/>
+   </Universe>
+   <Universe Name="Universe 3" ID="2">
+    <Input Plugin="Loopback" Name="Loopback 3" UID="" Line="2"/>
+    <Output Plugin="Loopback" Name="Loopback 3" UID="" Line="2">
+     <PluginParameters UniverseChannels="11"/>
+    </Output>
+   </Universe>
+   <Universe Name="Universe 4" ID="3"/>
+  </InputOutputMap>
+  <Fixture>
+   <Manufacturer>Martin</Manufacturer>
+   <Model>Atomic 3000</Model>
+   <Mode>Mode 3</Mode>
+   <ID>0</ID>
+   <Name>Atomic 3000 [1]</Name>
+   <Universe>0</Universe>
+   <Address>0</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>Quad Phase</Model>
+   <Mode>4-CH Mode</Mode>
+   <ID>1</ID>
+   <Name>Quad Phase [Master]</Name>
+   <Universe>0</Universe>
+   <Address>4</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>American DJ</Manufacturer>
+   <Model>Quad Phase</Model>
+   <Mode>4-CH Mode</Mode>
+   <ID>2</ID>
+   <Name>Quad Phase [Slave]</Name>
+   <Universe>0</Universe>
+   <Address>8</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>5 Channel</Mode>
+   <ID>3</ID>
+   <Name>Group selection [4]</Name>
+   <Universe>2</Universe>
+   <Address>0</Address>
+   <Channels>5</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>4</ID>
+   <Name>PAR Color Selector [5]</Name>
+   <Universe>2</Universe>
+   <Address>5</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>5</ID>
+   <Name>Trigger group swap [6]</Name>
+   <Universe>2</Universe>
+   <Address>6</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>6</ID>
+   <Name>Trigger dimmer flash [7]</Name>
+   <Universe>2</Universe>
+   <Address>7</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>7</ID>
+   <Name>Trigger flash white [8]</Name>
+   <Universe>2</Universe>
+   <Address>8</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>8</ID>
+   <Name>QUAD Rotation sync [9]</Name>
+   <Universe>2</Universe>
+   <Address>9</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>9</ID>
+   <Name>Speed BPM Trigger [10]</Name>
+   <Universe>2</Universe>
+   <Address>10</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>10</ID>
+   <Name>Compact Par 7 Tri [11]</Name>
+   <Universe>0</Universe>
+   <Address>12</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>11</ID>
+   <Name>Compact Par 7 Tri [12]</Name>
+   <Universe>0</Universe>
+   <Address>20</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>12</ID>
+   <Name>Compact Par 7 Tri [13]</Name>
+   <Universe>0</Universe>
+   <Address>28</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>13</ID>
+   <Name>Compact Par 7 Tri [14]</Name>
+   <Universe>0</Universe>
+   <Address>36</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>14</ID>
+   <Name>Compact Par 7 Tri [15]</Name>
+   <Universe>0</Universe>
+   <Address>44</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>15</ID>
+   <Name>Compact Par 7 Tri [16]</Name>
+   <Universe>0</Universe>
+   <Address>52</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>16</ID>
+   <Name>Compact Par 7 Tri [17]</Name>
+   <Universe>0</Universe>
+   <Address>60</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Compact Par 7 Tri</Model>
+   <Mode>8  Channel</Mode>
+   <ID>17</ID>
+   <Name>Compact Par 7 Tri [18]</Name>
+   <Universe>0</Universe>
+   <Address>68</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <FixtureGroup ID="0">
+   <Name>PAR Left</Name>
+   <Size X="3" Y="1"/>
+   <Head X="0" Y="0" Fixture="10">0</Head>
+   <Head X="1" Y="0" Fixture="11">0</Head>
+   <Head X="2" Y="0" Fixture="12">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="1">
+   <Name>PAR Right</Name>
+   <Size X="3" Y="1"/>
+   <Head X="0" Y="0" Fixture="13">0</Head>
+   <Head X="1" Y="0" Fixture="14">0</Head>
+   <Head X="2" Y="0" Fixture="15">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="2">
+   <Name>PAR Extra</Name>
+   <Size X="2" Y="1"/>
+   <Head X="0" Y="0" Fixture="16">0</Head>
+   <Head X="1" Y="0" Fixture="17">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="3">
+   <Name>PAR Odd</Name>
+   <Size X="3" Y="1"/>
+   <Head X="0" Y="0" Fixture="10">0</Head>
+   <Head X="1" Y="0" Fixture="12">0</Head>
+   <Head X="2" Y="0" Fixture="14">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="4">
+   <Name>PAR All</Name>
+   <Size X="6" Y="1"/>
+   <Head X="0" Y="0" Fixture="10">0</Head>
+   <Head X="1" Y="0" Fixture="11">0</Head>
+   <Head X="2" Y="0" Fixture="12">0</Head>
+   <Head X="3" Y="0" Fixture="13">0</Head>
+   <Head X="4" Y="0" Fixture="14">0</Head>
+   <Head X="5" Y="0" Fixture="15">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="5">
+   <Name>PAR Even</Name>
+   <Size X="3" Y="1"/>
+   <Head X="0" Y="0" Fixture="11">0</Head>
+   <Head X="1" Y="0" Fixture="13">0</Head>
+   <Head X="2" Y="0" Fixture="15">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="6">
+   <Name>Trigger group swap</Name>
+   <Size X="1" Y="1"/>
+   <Head X="0" Y="0" Fixture="5">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="7">
+   <Name>Trigger dimmer flash</Name>
+   <Size X="1" Y="1"/>
+   <Head X="0" Y="0" Fixture="6">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="8">
+   <Name>Trigger flash white</Name>
+   <Size X="1" Y="1"/>
+   <Head X="0" Y="0" Fixture="7">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="9">
+   <Name>Atomic strobe</Name>
+   <Size X="1" Y="1"/>
+   <Head X="0" Y="0" Fixture="0">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="10">
+   <Name>QUADs</Name>
+   <Size X="2" Y="2"/>
+   <Head X="1" Y="0" Fixture="2">0</Head>
+   <Head X="0" Y="1" Fixture="1">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="11">
+   <Name>QUAD Rotation sync</Name>
+   <Size X="1" Y="1"/>
+   <Head X="0" Y="0" Fixture="8">0</Head>
+  </FixtureGroup>
+  <Palette ID="0" Type="Color" Name="Color / Red" Value="#ff0000000000"/>
+  <Palette ID="1" Type="Color" Name="Color / Orange" Value="#ff9900000000"/>
+  <Palette ID="2" Type="Color" Name="Color / Yellow" Value="#ffff00000000"/>
+  <Palette ID="3" Type="Color" Name="Color / Green" Value="#00ff00000000"/>
+  <Palette ID="4" Type="Color" Name="Color / Cyan" Value="#00ffff000000"/>
+  <Palette ID="5" Type="Color" Name="Color / Blue" Value="#0000ff000000"/>
+  <Palette ID="6" Type="Color" Name="Color / Magenta" Value="#9900ff000000"/>
+  <Palette ID="7" Type="Color" Name="Color / Pink" Value="#ff00ff000000"/>
+  <Palette ID="8" Type="Dimmer" Name="Intensity / 100%" Value="129"/>
+  <Palette ID="9" Type="Dimmer" Name="Intensity / 0&amp; (Off)" Value="0"/>
+  <Palette ID="10" Type="Color" Name="Color / Black" Value="#000000000000"/>
+  <Palette ID="11" Type="Color" Name="Color / White" Value="#b5ff76000000"/>
+  <Palette ID="12" Type="Shutter" Name="PAR Strobe slow" Value="15,65"/>
+  <Palette ID="13" Type="Shutter" Name="PAR Strobe medium" Value="15,89"/>
+  <Palette ID="14" Type="Shutter" Name="PAR Strobe fast" Value="15,95"/>
+  <Palette ID="15" Type="Shutter" Name="PAR Strobe off" Value="7,0"/>
+  <Palette ID="16" Type="Dimmer" Name="PAR Flash intensity" Value="255"/>
+  <Function ID="0" Type="Scene" Name="PAR Left / Colors / Red" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="0"/>
+  </Function>
+  <Function ID="1" Type="Scene" Name="PAR Left / Colors / Orange" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="1"/>
+  </Function>
+  <Function ID="2" Type="Scene" Name="PAR Left / Colors / Yellow" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="2"/>
+  </Function>
+  <Function ID="3" Type="Scene" Name="PAR Left / Colors / Green" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="4" Type="Scene" Name="PAR Left / Colors / Cyan" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="4"/>
+  </Function>
+  <Function ID="5" Type="Scene" Name="PAR Left / Colors / Blue" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="5"/>
+  </Function>
+  <Function ID="6" Type="Scene" Name="PAR Left / Colors / Magenta" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="6"/>
+  </Function>
+  <Function ID="7" Type="Scene" Name="PAR Left / Colors / Pink" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="7"/>
+  </Function>
+  <Function ID="8" Type="Scene" Name="PAR Right / Colors / Red" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="0"/>
+  </Function>
+  <Function ID="9" Type="Scene" Name="PAR Right / Colors / Yellow" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="2"/>
+  </Function>
+  <Function ID="10" Type="Scene" Name="PAR Right / Colors / Pink" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="7"/>
+  </Function>
+  <Function ID="11" Type="Scene" Name="PAR Right / Colors / Orange" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="1"/>
+  </Function>
+  <Function ID="12" Type="Scene" Name="PAR Right / Colors / Magenta" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="6"/>
+  </Function>
+  <Function ID="13" Type="Scene" Name="PAR Right / Colors / Green" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="14" Type="Scene" Name="PAR Right / Colors / Cyan" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="4"/>
+  </Function>
+  <Function ID="15" Type="Scene" Name="PAR Right / Colors / Blue" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="5"/>
+  </Function>
+  <Function ID="16" Type="RGBMatrix" Name="Trigger group swap (BPM)" Path="BPM Triggers">
+   <Speed FadeIn="0" FadeOut="0" Duration="141"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>6</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="17" Type="Script" Name="Group Swap Dynamic" Path="PAR Group Logic" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Swaps%20the%20colors%20between%20even%20and%20odd%20groups%2C%20or%20left%20and%20right%20groups%2C%20depending%20on%20which%20group%20is%20currently%20active.</Command>
+   <Command></Command>
+   <Command>const%20evenGroup%20%3D%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%3B</Command>
+   <Command>const%20oddGroup%20%3D%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20leftGroup%20%3D%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%3B</Command>
+   <Command>const%20rightGroup%20%3D%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20evenActive%20%3D%20Object.entries%28evenGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20oddActive%20%3D%20Object.entries%28oddGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>const%20leftActive%20%3D%20Object.entries%28leftGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20rightActive%20%3D%20Object.entries%28rightGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>const%20isEvenOddActive%20%3D%20evenActive%20%7C%7C%20oddActive%3B</Command>
+   <Command>const%20isLeftRightActive%20%3D%20leftActive%20%7C%7C%20rightActive%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Swap%20the%20active%20functions%20between%20even%20and%20odd%20groups%2C%20or%20left%20and%20right%20groups</Command>
+   <Command>if%20%28isEvenOddActive%29%20%7B</Command>
+   <Command>%20%20%20%20%2F%2F%20Stop%20the%20currently%20running%20functions%20on%20both%20sides</Command>
+   <Command>%20%20%20%20if%20%28oddActive%29%20Engine.stopFunction%28oddActive%5B1%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28evenActive%29%20Engine.stopFunction%28evenActive%5B1%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%20%20%20%20%2F%2F%20Start%20the%20function%20on%20the%20opposite%20side%20if%20one%20was%20active</Command>
+   <Command>%20%20%20%20if%20%28evenActive%29%20Engine.startFunction%28oddGroup%5BevenActive%5B0%5D%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28oddActive%29%20Engine.startFunction%28evenGroup%5BoddActive%5B0%5D%5D%29%3B</Command>
+   <Command>%7D%20else%20if%20%28isLeftRightActive%29%20%7B</Command>
+   <Command>%20%20%20%20%2F%2F%20Stop%20the%20currently%20running%20functions%20on%20both%20sides</Command>
+   <Command>%20%20%20%20if%20%28rightActive%29%20Engine.stopFunction%28rightActive%5B1%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28leftActive%29%20Engine.stopFunction%28leftActive%5B1%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%20%20%20%20%2F%2F%20Start%20the%20function%20on%20the%20opposite%20side%20if%20one%20was%20active</Command>
+   <Command>%20%20%20%20if%20%28leftActive%29%20Engine.startFunction%28rightGroup%5BleftActive%5B0%5D%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28rightActive%29%20Engine.startFunction%28leftGroup%5BrightActive%5B0%5D%5D%29%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="18" Type="RGBMatrix" Name="Trigger dimmer flash (BPM)" Path="BPM Triggers">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>7</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="19" Type="RGBMatrix" Name="Trigger flash white (BPM)" Path="BPM Triggers">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>8</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="20" Type="RGBMatrix" Name="PAR Blackout" Path="PAR" BlendMode="Subtractive">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="21" Type="Script" Name="Switch grouping" Path="PAR Group Logic" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Switches%20the%20grouping%20from%20even%2Fodd%20to%20left%2Fright%20or%20vice%20versa%2C%20depending%20on%20which%20group%20is%20currently%20active.</Command>
+   <Command></Command>
+   <Command>const%20evenGroup%20%3D%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%3B</Command>
+   <Command>const%20oddGroup%20%3D%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20leftGroup%20%3D%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%3B</Command>
+   <Command>const%20rightGroup%20%3D%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20evenActive%20%3D%20Object.entries%28evenGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20oddActive%20%3D%20Object.entries%28oddGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>const%20leftActive%20%3D%20Object.entries%28leftGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20rightActive%20%3D%20Object.entries%28rightGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>const%20isEvenOddActive%20%3D%20evenActive%20%7C%7C%20oddActive%3B</Command>
+   <Command>const%20isLeftRightActive%20%3D%20leftActive%20%7C%7C%20rightActive%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Stop%20all%20functions%20in%20both%20groups%20before%20switching%20if%20running</Command>
+   <Command>if%20%28oddActive%29%20Engine.stopFunction%28oddActive%5B1%5D%29%3B</Command>
+   <Command>if%20%28evenActive%29%20Engine.stopFunction%28evenActive%5B1%5D%29%3B</Command>
+   <Command>if%20%28rightActive%29%20Engine.stopFunction%28rightActive%5B1%5D%29%3B</Command>
+   <Command>if%20%28leftActive%29%20Engine.stopFunction%28leftActive%5B1%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Swap%20the%20active%20functions%20between%20even%20and%20odd%20groups%2C%20or%20left%20and%20right%20groups</Command>
+   <Command>if%20%28isEvenOddActive%29%20%7B</Command>
+   <Command>%20%20%20%20%2F%2F%20Start%20the%20function%20in%20the%20opposite%20group%20if%20one%20was%20active</Command>
+   <Command>%20%20%20%20if%20%28evenActive%29%20Engine.startFunction%28rightGroup%5BevenActive%5B0%5D%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28oddActive%29%20Engine.startFunction%28leftGroup%5BoddActive%5B0%5D%5D%29%3B</Command>
+   <Command>%7D%20else%20if%20%28isLeftRightActive%29%20%7B</Command>
+   <Command>%20%20%20%20%2F%2F%20Start%20the%20function%20in%20the%20opposite%20group%20if%20one%20was%20active</Command>
+   <Command>%20%20%20%20if%20%28rightActive%29%20Engine.startFunction%28evenGroup%5BrightActive%5B0%5D%5D%29%3B</Command>
+   <Command>%20%20%20%20if%20%28leftActive%29%20Engine.startFunction%28oddGroup%5BleftActive%5B0%5D%5D%29%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="22" Type="Scene" Name="Atomic strobe / Slow" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,2,60</FixtureVal>
+  </Function>
+  <Function ID="23" Type="Scene" Name="Atomic strobe / Medium" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,2,143</FixtureVal>
+  </Function>
+  <Function ID="24" Type="Scene" Name="PAR Left / Colors / Black" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="10"/>
+  </Function>
+  <Function ID="25" Type="Scene" Name="PAR Right / Colors / Black" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="10"/>
+  </Function>
+  <Function ID="26" Type="Scene" Name="Atomic strobe / Fast" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,2,227</FixtureVal>
+  </Function>
+  <Function ID="27" Type="Scene" Name="_Flash dimmer 100%" Path="PAR/PAR All/Dimmer effects">
+   <Speed FadeIn="0" FadeOut="50" Duration="0"/>
+   <FixtureVal ID="15">0,255,1,255,2,0,3,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,0,3,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,0,3,0</FixtureVal>
+   <FixtureVal ID="12">0,255</FixtureVal>
+   <FixtureVal ID="11">0,255</FixtureVal>
+   <FixtureVal ID="10">0,255</FixtureVal>
+   <FixtureGroup ID="4"/>
+   <Palette ID="8"/>
+  </Function>
+  <Function ID="28" Type="RGBMatrix" Name="PAR All / Effects / Alternate Left-Right" Path="PAR/PAR All/Dimmer effects" BlendMode="Mask">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="3"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="29" Type="RGBMatrix" Name="PAR All / Effects / Even-Odd" Path="PAR/PAR All/Dimmer effects" BlendMode="Mask">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Even/Odd</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+  </Function>
+  <Function ID="30" Type="Scene" Name="PAR Left / Dimmer / Off" Path="PAR/PAR Left/Dimmer">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="12">0,0</FixtureVal>
+   <FixtureVal ID="11">0,0</FixtureVal>
+   <FixtureVal ID="10">0,0</FixtureVal>
+   <FixtureGroup ID="0"/>
+   <Palette ID="9"/>
+  </Function>
+  <Function ID="31" Type="Scene" Name="PAR Left / Dimmer / 100%" Path="PAR/PAR Left/Dimmer">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="8"/>
+  </Function>
+  <Function ID="32" Type="Scene" Name="PAR Left / Dimmer / Follow slider" Path="PAR/PAR Left/Dimmer">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+  </Function>
+  <Function ID="33" Type="Scene" Name="New Scene" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+  </Function>
+  <Function ID="34" Type="RGBMatrix" Name="PAR All / Effects / Random (1 On)" Path="PAR/PAR All/Dimmer effects" BlendMode="Mask">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Random Single</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+  </Function>
+  <Function ID="35" Type="RGBMatrix" Name="PAR All / Effects / Random (1 Off)" Path="PAR/PAR All/Dimmer effects" BlendMode="Subtractive">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Random Single</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+  </Function>
+  <Function ID="36" Type="RGBMatrix" Name="PAR All / Effects / One by one" Path="PAR/PAR All/Dimmer effects" BlendMode="Mask">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">One By One</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+  </Function>
+  <Function ID="37" Type="RGBMatrix" Name="PAR All / Effects / Waves out" Path="PAR/PAR All/Dimmer effects" BlendMode="Mask">
+   <Speed FadeIn="0" FadeOut="0" Duration="141"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Waves</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="direction" Value="Out"/>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="tailfade" Value="Yes"/>
+   <Property Name="taillength" Value="100"/>
+  </Function>
+  <Function ID="38" Type="Scene" Name="PAR All / Effects / Flash dimmer" Path="PAR/PAR All/Dimmer effects">
+   <Speed FadeIn="0" FadeOut="141" Duration="0"/>
+   <FixtureVal ID="10">0,255</FixtureVal>
+   <FixtureVal ID="11">0,255</FixtureVal>
+   <FixtureVal ID="12">0,255</FixtureVal>
+   <FixtureVal ID="13">0,255</FixtureVal>
+   <FixtureVal ID="14">0,255</FixtureVal>
+   <FixtureVal ID="15">0,255</FixtureVal>
+   <FixtureGroup ID="4"/>
+   <Palette ID="8"/>
+  </Function>
+  <Function ID="39" Type="Scene" Name="PAR Left / Colors / White" Path="PAR/PAR Left/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="40" Type="Scene" Name="PAR All / Effects / Flash white" Path="PAR/PAR All/Dimmer effects">
+   <Speed FadeIn="0" FadeOut="141" Duration="0"/>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureVal ID="15">0,255,1,255,2,255,3,255</FixtureVal>
+   <FixtureGroup ID="4"/>
+   <Palette ID="8"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="41" Type="Scene" Name="PAR Right / Colors / White" Path="PAR/PAR Right/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="42" Type="Scene" Name="Atomic strobe / Single strobe" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="43" Type="Scene" Name="PAR Left Active" Path="PAR Group Logic/PAR Group Selection">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">1,255</FixtureVal>
+  </Function>
+  <Function ID="44" Type="Scene" Name="PAR Right Active" Path="PAR Group Logic/PAR Group Selection">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255</FixtureVal>
+  </Function>
+  <Function ID="45" Type="Script" Name="Group color switch / RED" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22RED%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="46" Type="Script" Name="Group color switch / BLUE" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22BLUE%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="47" Type="Script" Name="Group color switch / GREEN" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22GREEN%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="48" Type="Script" Name="Group color switch / BLACK" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22BLACK%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="49" Type="Script" Name="Group color switch / WHITE" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22WHITE%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="50" Type="Script" Name="Group color switch / YELLOW" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22YELLOW%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="51" Type="Script" Name="Group color switch / PINK" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22PINK%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="52" Type="Script" Name="Group color switch / MAGENTA" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22MAGENTA%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="53" Type="Script" Name="Group color switch / ORANGE" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22ORANGE%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="54" Type="Script" Name="Group color switch / CYAN" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Configuration</Command>
+   <Command>const%20color%20%3D%20%22CYAN%22</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="55" Type="Scene" Name="PAR All Active" Path="PAR Group Logic/PAR Group Selection">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255</FixtureVal>
+  </Function>
+  <Function ID="56" Type="Scene" Name="PAR Even Active" Path="PAR Group Logic/PAR Group Selection">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">3,255</FixtureVal>
+  </Function>
+  <Function ID="57" Type="Scene" Name="PAR Odd Active" Path="PAR Group Logic/PAR Group Selection">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">4,255</FixtureVal>
+  </Function>
+  <Function ID="58" Type="Scene" Name="PAR All / Colors / Black" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="10"/>
+  </Function>
+  <Function ID="59" Type="Scene" Name="PAR All / Colors / Blue" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="5"/>
+  </Function>
+  <Function ID="60" Type="Scene" Name="PAR All / Colors / Cyan" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="4"/>
+  </Function>
+  <Function ID="61" Type="Scene" Name="PAR All / Colors / Green" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="62" Type="Scene" Name="PAR All / Colors / Magenta" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="6"/>
+  </Function>
+  <Function ID="63" Type="Scene" Name="PAR All / Colors / Orange" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="1"/>
+  </Function>
+  <Function ID="64" Type="Scene" Name="PAR All / Colors / Pink" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="7"/>
+  </Function>
+  <Function ID="65" Type="Scene" Name="PAR All / Colors / Red" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="0"/>
+  </Function>
+  <Function ID="66" Type="Scene" Name="PAR All / Colors / White" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="67" Type="Scene" Name="PAR All / Colors / Yellow" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="2"/>
+  </Function>
+  <Function ID="68" Type="Scene" Name="PAR Even / Colors / Black" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="10"/>
+  </Function>
+  <Function ID="69" Type="Scene" Name="PAR Even / Colors / Blue" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="5"/>
+  </Function>
+  <Function ID="70" Type="Scene" Name="PAR Even / Colors / Cyan" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="4"/>
+  </Function>
+  <Function ID="71" Type="Scene" Name="PAR Even / Colors / Green" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="72" Type="Scene" Name="PAR Even / Colors / Magenta" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="6"/>
+  </Function>
+  <Function ID="73" Type="Scene" Name="PAR Even / Colors / Orange" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="1"/>
+  </Function>
+  <Function ID="74" Type="Scene" Name="PAR Even / Colors / Pink" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="7"/>
+  </Function>
+  <Function ID="75" Type="Scene" Name="PAR Even / Colors / Red" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="0"/>
+  </Function>
+  <Function ID="76" Type="Scene" Name="PAR Even / Colors / White" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="77" Type="Scene" Name="PAR Even / Colors / Yellow" Path="PAR/PAR Even/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="5"/>
+   <Palette ID="2"/>
+  </Function>
+  <Function ID="78" Type="Scene" Name="PAR Odd / Colors / Black" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="10"/>
+  </Function>
+  <Function ID="79" Type="Scene" Name="PAR Odd / Colors / Blue" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="5"/>
+  </Function>
+  <Function ID="80" Type="Scene" Name="PAR Odd / Colors / Cyan" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="4"/>
+  </Function>
+  <Function ID="81" Type="Scene" Name="PAR Odd / Colors / Green" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="82" Type="Scene" Name="PAR Odd / Colors / Magenta" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="6"/>
+  </Function>
+  <Function ID="83" Type="Scene" Name="PAR Odd / Colors / Orange" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="1"/>
+  </Function>
+  <Function ID="84" Type="Scene" Name="PAR Odd / Colors / Pink" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="7"/>
+  </Function>
+  <Function ID="85" Type="Scene" Name="PAR Odd / Colors / Red" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="0"/>
+  </Function>
+  <Function ID="86" Type="Scene" Name="PAR Odd / Colors / White" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="11"/>
+  </Function>
+  <Function ID="87" Type="Scene" Name="PAR Odd / Colors / Yellow" Path="PAR/PAR Odd/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="3"/>
+   <Palette ID="2"/>
+  </Function>
+  <Function ID="88" Type="Script" Name="Group swap color / Left Right" Path="PAR Group Logic/PAR Group Color Swaps" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>const%20leftGroup%20%3D%20%7B</Command>
+   <Command>%20%20%20%20BLACK%3A%2024%2C</Command>
+   <Command>%20%20%20%20BLUE%3A%205%2C</Command>
+   <Command>%20%20%20%20CYAN%3A%204%2C</Command>
+   <Command>%20%20%20%20GREEN%3A%203%2C</Command>
+   <Command>%20%20%20%20MAGENTA%3A%206%2C</Command>
+   <Command>%20%20%20%20ORANGE%3A%201%2C</Command>
+   <Command>%20%20%20%20PINK%3A%207%2C</Command>
+   <Command>%20%20%20%20RED%3A%200%2C</Command>
+   <Command>%20%20%20%20WHITE%3A%2039%2C</Command>
+   <Command>%20%20%20%20YELLOW%3A%202</Command>
+   <Command>%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20rightGroup%20%3D%20%7B</Command>
+   <Command>%20%20%20%20BLACK%3A%2025%2C</Command>
+   <Command>%20%20%20%20BLUE%3A%2015%2C</Command>
+   <Command>%20%20%20%20CYAN%3A%2014%2C</Command>
+   <Command>%20%20%20%20GREEN%3A%2013%2C</Command>
+   <Command>%20%20%20%20MAGENTA%3A%2012%2C</Command>
+   <Command>%20%20%20%20ORANGE%3A%2011%2C</Command>
+   <Command>%20%20%20%20PINK%3A%2010%2C</Command>
+   <Command>%20%20%20%20RED%3A%208%2C</Command>
+   <Command>%20%20%20%20WHITE%3A%2041%2C</Command>
+   <Command>%20%20%20%20YELLOW%3A%209</Command>
+   <Command>%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20leftActive%20%3D%20Object.entries%28leftGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20rightActive%20%3D%20Object.entries%28rightGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Stop%20the%20currently%20running%20functions%20on%20both%20sides</Command>
+   <Command>if%20%28rightActive%29%20Engine.stopFunction%28rightActive%5B1%5D%29%3B</Command>
+   <Command>if%20%28leftActive%29%20Engine.stopFunction%28leftActive%5B1%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Start%20the%20function%20on%20the%20opposite%20side%20if%20one%20was%20active</Command>
+   <Command>if%20%28leftActive%29%20Engine.startFunction%28rightGroup%5BleftActive%5B0%5D%5D%29%3B</Command>
+   <Command>if%20%28rightActive%29%20Engine.startFunction%28leftGroup%5BrightActive%5B0%5D%5D%29%3B</Command>
+  </Function>
+  <Function ID="89" Type="Script" Name="Group swap color / Even Odd" Path="PAR Group Logic/PAR Group Color Swaps" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>const%20evenGroup%20%3D%20%7B</Command>
+   <Command>%20%20%20%20BLACK%3A%2068%2C</Command>
+   <Command>%20%20%20%20BLUE%3A%2069%2C</Command>
+   <Command>%20%20%20%20CYAN%3A%2070%2C</Command>
+   <Command>%20%20%20%20GREEN%3A%2071%2C</Command>
+   <Command>%20%20%20%20MAGENTA%3A%2072%2C</Command>
+   <Command>%20%20%20%20ORANGE%3A%2073%2C</Command>
+   <Command>%20%20%20%20PINK%3A%2074%2C</Command>
+   <Command>%20%20%20%20RED%3A%2075%2C</Command>
+   <Command>%20%20%20%20WHITE%3A%2076%2C</Command>
+   <Command>%20%20%20%20YELLOW%3A%2077</Command>
+   <Command>%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20oddGroup%20%3D%20%7B</Command>
+   <Command>%20%20%20%20BLACK%3A%2078%2C</Command>
+   <Command>%20%20%20%20BLUE%3A%2079%2C</Command>
+   <Command>%20%20%20%20CYAN%3A%2080%2C</Command>
+   <Command>%20%20%20%20GREEN%3A%2081%2C</Command>
+   <Command>%20%20%20%20MAGENTA%3A%2082%2C</Command>
+   <Command>%20%20%20%20ORANGE%3A%2083%2C</Command>
+   <Command>%20%20%20%20PINK%3A%2084%2C</Command>
+   <Command>%20%20%20%20RED%3A%2085%2C</Command>
+   <Command>%20%20%20%20WHITE%3A%2086%2C</Command>
+   <Command>%20%20%20%20YELLOW%3A%2087</Command>
+   <Command>%7D%3B</Command>
+   <Command></Command>
+   <Command>const%20evenActive%20%3D%20Object.entries%28evenGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command>const%20oddActive%20%3D%20Object.entries%28oddGroup%29.find%28entry%20%3D%3E%20Engine.isFunctionRunning%28entry%5B1%5D%29%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Stop%20the%20currently%20running%20functions%20on%20both%20sides</Command>
+   <Command>if%20%28oddActive%29%20Engine.stopFunction%28oddActive%5B1%5D%29%3B</Command>
+   <Command>if%20%28evenActive%29%20Engine.stopFunction%28evenActive%5B1%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Start%20the%20function%20on%20the%20opposite%20side%20if%20one%20was%20active</Command>
+   <Command>if%20%28evenActive%29%20Engine.startFunction%28oddGroup%5BevenActive%5B0%5D%5D%29%3B</Command>
+   <Command>if%20%28oddActive%29%20Engine.startFunction%28evenGroup%5BoddActive%5B0%5D%5D%29%3B</Command>
+  </Function>
+  <Function ID="90" Type="Script" Name="Color switch handler" Path="PAR Group Logic/PAR Group Color Switching" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>%2F%2F%20Read%20current%20DMX%20values%20from%20Universe%203%20%28Index%202%29%20for%20Channels%201-5%20%28Indices%200-4%29</Command>
+   <Command>const%20universe%20%3D%202%3B</Command>
+   <Command>const%20channelStart%20%3D%200%3B</Command>
+   <Command></Command>
+   <Command>const%20group%20%3D</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%29%20%3E%20127%20%3F%20%27all%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%201%29%20%3E%20127%20%3F%20%27left%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%202%29%20%3E%20127%20%3F%20%27right%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%203%29%20%3E%20127%20%3F%20%27even%27%20%3A</Command>
+   <Command>%20%20%20%20Engine.getChannelValue%28universe%2C%20channelStart%20%2B%204%29%20%3E%20127%20%3F%20%27odd%27%20%3A%20null%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Read%20the%20current%20DMX%20value%20from%20the%20next%20channel%20to%20determine%20the%20color</Command>
+   <Command>const%20color%20%3D%20%7B</Command>
+   <Command>%20%20%20%200%3A%20BLACK%2C</Command>
+   <Command>%20%20%20%201%3A%20BLUE%2C</Command>
+   <Command>%20%20%20%202%3A%20CYAN%2C</Command>
+   <Command>%20%20%20%203%3A%20GREEN%2C</Command>
+   <Command>%20%20%20%204%3A%20MAGENTA%2C</Command>
+   <Command>%20%20%20%205%3A%20ORANGE%2C</Command>
+   <Command>%20%20%20%206%3A%20PINK%2C</Command>
+   <Command>%20%20%20%207%3A%20RED%2C</Command>
+   <Command>%20%20%20%208%3A%20WHITE%2C</Command>
+   <Command>%20%20%20%209%3A%20YELLOW%2C</Command>
+   <Command>%7D%5BEngine.getChannelValue%28universe%2C%20channelStart%20%2B%205%29%5D</Command>
+   <Command></Command>
+   <Command>%2F%2F%20COMMON%20CODE</Command>
+   <Command>const%20groupedColorFunctions%20%3D%20%7B</Command>
+   <Command>%20%20%20%20all%3A%20%7B%20BLACK%3A%2058%2C%20BLUE%3A%2059%2C%20CYAN%3A%2060%2C%20GREEN%3A%2061%2C%20MAGENTA%3A%2062%2C%20ORANGE%3A%2063%2C%20PINK%3A%2064%2C%20RED%3A%2065%2C%20WHITE%3A%2066%2C%20YELLOW%3A%2067%20%7D%2C</Command>
+   <Command>%20%20%20%20left%3A%20%7B%20BLACK%3A%2024%2C%20BLUE%3A%205%2C%20CYAN%3A%204%2C%20GREEN%3A%203%2C%20MAGENTA%3A%206%2C%20ORANGE%3A%201%2C%20PINK%3A%207%2C%20RED%3A%200%2C%20WHITE%3A%2039%2C%20YELLOW%3A%202%20%7D%2C</Command>
+   <Command>%20%20%20%20right%3A%20%7B%20BLACK%3A%2025%2C%20BLUE%3A%2015%2C%20CYAN%3A%2014%2C%20GREEN%3A%2013%2C%20MAGENTA%3A%2012%2C%20ORANGE%3A%2011%2C%20PINK%3A%2010%2C%20RED%3A%208%2C%20WHITE%3A%2041%2C%20YELLOW%3A%209%20%7D%2C</Command>
+   <Command>%20%20%20%20even%3A%20%7B%20BLACK%3A%2068%2C%20BLUE%3A%2069%2C%20CYAN%3A%2070%2C%20GREEN%3A%2071%2C%20MAGENTA%3A%2072%2C%20ORANGE%3A%2073%2C%20PINK%3A%2074%2C%20RED%3A%2075%2C%20WHITE%3A%2076%2C%20YELLOW%3A%2077%20%7D%2C</Command>
+   <Command>%20%20%20%20odd%3A%20%7B%20BLACK%3A%2078%2C%20BLUE%3A%2079%2C%20CYAN%3A%2080%2C%20GREEN%3A%2081%2C%20MAGENTA%3A%2082%2C%20ORANGE%3A%2083%2C%20PINK%3A%2084%2C%20RED%3A%2085%2C%20WHITE%3A%2086%2C%20YELLOW%3A%2087%20%7D%2C</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20getFunctionId%20%3D%20%28group%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20const%20groupFunctions%20%3D%20groupedColorFunctions%5Bgroup%5D%3B</Command>
+   <Command>%20%20%20%20if%20%28%21groupFunctions%29%20return%20null%3B</Command>
+   <Command>%20%20%20%20return%20groupFunctions%5Bcolor%5D%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20stopGroupFunctions%20%3D%20%28groups%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20for%20%28const%20group%20of%20groups%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20Object.values%28groupedColorFunctions%5Bgroup%5D%29.forEach%28%28func%29%20%3D%3E%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20if%20%28Engine.isFunctionRunning%28func%29%29%20%7B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Engine.stopFunction%28func%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20%20%20%20%20%7D</Command>
+   <Command>%20%20%20%20%20%20%20%20%7D%29</Command>
+   <Command>%20%20%20%20%7D</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>const%20keepGroupAll%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27left%27%2C%20%27right%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupLeftRight%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27even%27%2C%20%27odd%27%5D%29%3B</Command>
+   <Command>const%20keepGroupEvenOdd%20%3D%20%28%29%20%3D%3E%20stopGroupFunctions%28%5B%27all%27%2C%20%27left%27%2C%20%27right%27%5D%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Keep%20started%20functions%20running%20after%20this%20script%20finishes</Command>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20toggleFunction%20%3D%20%28id%29%20%3D%3E</Command>
+   <Command>%09Engine.isFunctionRunning%28id%29%20%3F</Command>
+   <Command>%09%09Engine.stopFunction%28id%29%20%3A</Command>
+   <Command>%09%09Engine.startFunction%28id%29%3B</Command>
+   <Command></Command>
+   <Command>const%20functionId%20%3D%20getFunctionId%28group%29%3B</Command>
+   <Command>if%20%28functionId%20%21%3D%3D%20null%29%20%7B</Command>
+   <Command>%20%20%20%20toggleFunction%28functionId%29%3B</Command>
+   <Command>%7D</Command>
+   <Command></Command>
+   <Command>switch%20%28group%29%20%7B</Command>
+   <Command>%20%20%20%20case%20%27all%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupAll%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27left%27%3A</Command>
+   <Command>%20%20%20%20case%20%27right%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupLeftRight%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%20%20%20%20case%20%27even%27%3A</Command>
+   <Command>%20%20%20%20case%20%27odd%27%3A</Command>
+   <Command>%20%20%20%20%20%20%20%20keepGroupEvenOdd%28%29%3B</Command>
+   <Command>%20%20%20%20%20%20%20%20break%3B</Command>
+   <Command>%7D</Command>
+  </Function>
+  <Function ID="91" Type="Scene" Name="Atomic strobe / Nuclear" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,1,255,2,255</FixtureVal>
+  </Function>
+  <Function ID="92" Type="Scene" Name="Atomic strobe / Off" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,0</FixtureVal>
+  </Function>
+  <Function ID="93" Type="Chaser" Name="Atomic strobe / BPM" Path="Atomic Strobe">
+   <Speed FadeIn="0" FadeOut="0" Duration="141"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="367" FadeOut="0">92</Step>
+   <Step Number="1" FadeIn="0" Hold="367" FadeOut="0">42</Step>
+  </Function>
+  <Function ID="94" Type="RGBMatrix" Name="QUAD / Sync rotation normal" Path="QUAD/Rotation sync script">
+   <Speed FadeIn="0" FadeOut="0" Duration="200"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>11</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="95" Type="RGBMatrix" Name="QUAD / Sync rotation inverted" Path="QUAD/Rotation sync script">
+   <Speed FadeIn="0" FadeOut="0" Duration="200"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>11</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="96" Type="Script" Name="QUAD / Sync script" Path="QUAD/Rotation sync script" Version="2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Command>Engine.stopOnExit%28false%29%3B</Command>
+   <Command></Command>
+   <Command>const%20isInverted%20%3D%20Engine.isFunctionRunning%2895%29%3B</Command>
+   <Command></Command>
+   <Command>%2F%2F%20Get%20the%20rotation%20of%20the%20master%20QUAD</Command>
+   <Command>%2F%2F%20134%20%28Stopped%29%20-%20135%20%28Slow%29%20-%20245%20%28Fast%29</Command>
+   <Command>const%20quadMasterRotation%20%3D%20Engine.getChannelValue%280%2C%205%29%3B</Command>
+   <Command>const%20normalizedRotation%20%3D%20quadMasterRotation%20-%20134%3B</Command>
+   <Command>const%20slaveRotation%20%3D%20isInverted%20%3F</Command>
+   <Command>%09121%20-%20normalizedRotation%20%3A</Command>
+   <Command>%09quadMasterRotation%3B</Command>
+   <Command></Command>
+   <Command>Engine.setFixture%282%2C%201%2C%20slaveRotation%29%3B</Command>
+  </Function>
+  <Function ID="97" Type="Scene" Name="QUAD / Rotation sound synced" Path="QUAD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">1,255</FixtureVal>
+   <FixtureVal ID="2">1,255</FixtureVal>
+  </Function>
+  <Function ID="98" Type="Scene" Name="QUAD / Shutter open" Path="QUAD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">3,255</FixtureVal>
+   <FixtureVal ID="2">3,255</FixtureVal>
+  </Function>
+  <Function ID="99" Type="Scene" Name="QUAD / Strobe slow" Path="QUAD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">2,53</FixtureVal>
+   <FixtureVal ID="2">2,53</FixtureVal>
+  </Function>
+  <Function ID="100" Type="Scene" Name="QUAD / Strobe medium" Path="QUAD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">2,139</FixtureVal>
+   <FixtureVal ID="2">2,139</FixtureVal>
+  </Function>
+  <Function ID="101" Type="Scene" Name="QUAD / Strobe fast" Path="QUAD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">2,255</FixtureVal>
+   <FixtureVal ID="2">2,255</FixtureVal>
+  </Function>
+  <Function ID="102" Type="Scene" Name="PAR / Strobe slow" Path="PAR/Strobes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="12"/>
+  </Function>
+  <Function ID="103" Type="Scene" Name="PAR / Strobe medium" Path="PAR/Strobes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="13"/>
+  </Function>
+  <Function ID="104" Type="Scene" Name="PAR / Strobe fast" Path="PAR/Strobes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="4"/>
+   <Palette ID="14"/>
+  </Function>
+  <Function ID="105" Type="RGBMatrix" Name="PAR All / Rainbow gradient" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Gradient</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="presetIndex" Value="Rainbow"/>
+   <Property Name="presetSize" Value="40"/>
+  </Function>
+  <Function ID="106" Type="RGBMatrix" Name="PAR All / Sunset gradient" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Gradient</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="presetIndex" Value="Sunset"/>
+  </Function>
+  <Function ID="107" Type="RGBMatrix" Name="PAR All / Abstract gradient" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Gradient</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="presetIndex" Value="Abstract"/>
+  </Function>
+  <Function ID="108" Type="RGBMatrix" Name="PAR All / Ocean gradient" Path="PAR/PAR All/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="283"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Gradient</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>4</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="presetIndex" Value="Ocean"/>
+  </Function>
+  <Function ID="109" Type="Scene" Name="PAR Strobe off" Path="PAR/Strobes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="10">4,0</FixtureVal>
+   <FixtureVal ID="11">4,0</FixtureVal>
+   <FixtureVal ID="12">4,0</FixtureVal>
+   <FixtureVal ID="13">4,0</FixtureVal>
+   <FixtureVal ID="14">4,0</FixtureVal>
+   <FixtureVal ID="15">4,0</FixtureVal>
+   <FixtureGroup ID="4"/>
+  </Function>
+  <Function ID="110" Type="Scene" Name="Speed BPM Trigger">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="9">0,255</FixtureVal>
+  </Function>
+  <Function ID="111" Type="Scene" Name="ALL CHANNELS OFF">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="17">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="16">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="15">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="14">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="12">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="13">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="11">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="10">0,0,1,0,2,0,3,0,4,0,5,0,6,0,7,0</FixtureVal>
+   <FixtureVal ID="2">0,0,1,0,2,0,3,0</FixtureVal>
+   <FixtureVal ID="1">0,0,1,0,2,0,3,0</FixtureVal>
+   <FixtureVal ID="0">0,0,1,0,2,0,3,0</FixtureVal>
+  </Function>
+  <Monitor DisplayMode="0" ShowLabels="0">
+   <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   <ChannelStyle>0</ChannelStyle>
+   <ValueStyle>0</ValueStyle>
+   <Grid Width="5" Height="3" Depth="5" Units="0" POV="1"/>
+   <StageItem>0</StageItem>
+   <FxItem ID="0" XPos="259.3" YPos="0" ZPos="2416.83"/>
+   <FxItem ID="1" XPos="562.622" YPos="0" ZPos="1467.71"/>
+   <FxItem ID="2" XPos="4197.65" YPos="0" ZPos="1320.94"/>
+   <FxItem ID="3" XPos="88.0626" YPos="0" ZPos="4593.93"/>
+   <FxItem ID="3" Head="1" XPos="440.313" YPos="1000" ZPos="4596.16"/>
+   <FxItem ID="3" Head="2" XPos="790.313" YPos="1000" ZPos="4596.16"/>
+   <FxItem ID="3" Head="3" XPos="1140.31" YPos="1000" ZPos="4596.16"/>
+   <FxItem ID="3" Head="4" XPos="1490.31" YPos="1000" ZPos="4596.16"/>
+   <FxItem ID="4" XPos="2118.4" YPos="0" ZPos="4598.83"/>
+   <FxItem ID="5" XPos="2676.13" YPos="0" ZPos="4598.83"/>
+   <FxItem ID="6" XPos="3243.64" YPos="0" ZPos="4608.61"/>
+   <FxItem ID="7" XPos="3772.02" YPos="0" ZPos="4613.5"/>
+   <FxItem ID="8" XPos="4236.79" YPos="0" ZPos="4608.61"/>
+   <FxItem ID="9" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="10" XPos="1203.52" YPos="1275.84" ZPos="1531.31"/>
+   <FxItem ID="11" XPos="1487.28" YPos="1275.84" ZPos="1531.31"/>
+   <FxItem ID="12" XPos="1771.04" YPos="1275.84" ZPos="1526.42"/>
+   <FxItem ID="13" XPos="2064.58" YPos="1275.84" ZPos="1516.63"/>
+   <FxItem ID="14" XPos="2353.23" YPos="1275.84" ZPos="1511.74"/>
+   <FxItem ID="15" XPos="2632.1" YPos="1275.84" ZPos="1516.63"/>
+   <FxItem ID="16" XPos="3650.6" YPos="1269.22" ZPos="2504.89"/>
+   <FxItem ID="17" XPos="3938.36" YPos="1275.84" ZPos="2509.79"/>
+  </Monitor>
+ </Engine>
+ <VirtualConsole>
+  <Frame Caption="Main">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1300" Height="810"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+   <Frame Caption="Frame 33" ID="32">
+    <WindowState Visible="True" X="582" Y="514" Width="394" Height="291"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="QUAD / Sync script" ID="31">
+     <WindowState Visible="True" X="308" Y="137" Width="34" Height="34"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="96"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="9"/>
+    </Button>
+    <Button Caption="QUAD open" ID="34">
+     <WindowState Visible="True" X="17" Y="17" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="98"/>
+     <Action>Toggle</Action>
+    </Button>
+    <SoloFrame Caption="Solo Frame 36" ID="35">
+     <WindowState Visible="True" X="102" Y="17" Width="85" Height="257"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Strobe medium" ID="36">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="100"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Strobe slow" ID="38">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="99"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Strobe fast" ID="39">
+      <WindowState Visible="True" X="0" Y="171" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="101"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 24" ID="23">
+     <WindowState Visible="True" X="291" Y="17" Width="85" Height="257" Z="1"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Rotation Inverted" ID="22">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="95"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Sound rotation" ID="24">
+      <WindowState Visible="True" X="0" Y="171" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="97"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Rotation Symmetric" ID="8">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="94"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <Slider Caption="Rotation speed" ID="0" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="205" Y="17" Width="85" Height="257"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="134" HighLimit="245" Value="245">
+      <Channel Fixture="1">1</Channel>
+     </Level>
+    </Slider>
+   </Frame>
+   <Frame Caption="Frame 11" ID="10">
+    <WindowState Visible="True" X="514" Y="17" Width="771" Height="479"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Frame Caption="Frame 133" ID="132">
+     <WindowState Visible="True" X="119" Y="17" Width="428" Height="51"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>False</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="SWAP COLORS" ID="2">
+      <WindowState Visible="True" X="171" Y="0" Width="171" Height="51"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu Sans,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium</Font>
+      </Appearance>
+      <Function ID="17"/>
+      <Action>Toggle</Action>
+      <Input ID="0" Universe="2" Channel="6"/>
+     </Button>
+     <Button Caption="SWAP GROUPING" ID="6">
+      <WindowState Visible="True" X="0" Y="0" Width="171" Height="51"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu Sans,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium</Font>
+      </Appearance>
+      <Function ID="21"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="SWAP (BPM)" ID="1">
+      <WindowState Visible="True" X="342" Y="0" Width="85" Height="51"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="16"/>
+      <Action>Toggle</Action>
+     </Button>
+    </Frame>
+    <Button Caption="Flash white" ID="63">
+     <WindowState Visible="True" X="205" Y="291" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="40"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="8"/>
+    </Button>
+    <Button Caption="Flash dimmer" ID="42">
+     <WindowState Visible="True" X="119" Y="291" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="38"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="7"/>
+    </Button>
+    <SoloFrame Caption="Solo Frame 44" ID="43">
+     <WindowState Visible="True" X="308" Y="291" Width="257" Height="171"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Even-Odd" ID="55">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="29"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Random" ID="58">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="34"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Waves out" ID="59">
+      <WindowState Visible="True" X="171" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="37"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Random (Negative)" ID="57">
+      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="35"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="One by one" ID="56">
+      <WindowState Visible="True" X="171" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="36"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Alternate Left-Right" ID="54">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="28"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <Button Caption="PAR Blackout" ID="5">
+     <WindowState Visible="True" X="17" Y="17" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="20"/>
+     <Action>Toggle</Action>
+    </Button>
+    <SoloFrame Caption="Solo Frame 8" ID="7">
+     <WindowState Visible="True" X="119" Y="377" Width="171" Height="85"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Flash dimmer (BPM)" ID="3">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="18"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Flash white (BPM)" ID="4">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="19"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 41" ID="40">
+     <WindowState Visible="True" X="582" Y="291" Width="171" Height="171"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Strobe off" ID="136">
+      <WindowState Visible="True" X="95" Y="95" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="109"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Strobe slow" ID="62">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="102"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Strobe medium" ID="99">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="103"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Strobe fast" ID="129">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="104"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 10" ID="53">
+     <WindowState Visible="True" X="119" Y="137" Width="617" Height="137"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Ocean" ID="134">
+      <WindowState Visible="True" X="531" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278212182</BackgroundColor>
+      </Appearance>
+      <Function ID="108"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Abstract" ID="131">
+      <WindowState Visible="True" X="445" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4283826262</BackgroundColor>
+      </Appearance>
+      <Function ID="107"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Sunset" ID="133">
+      <WindowState Visible="True" X="531" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4283839232</BackgroundColor>
+      </Appearance>
+      <Function ID="106"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Rainbow" ID="130">
+      <WindowState Visible="True" X="445" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4283826176</BackgroundColor>
+      </Appearance>
+      <Function ID="105"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="49">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4294940928</BackgroundColor>
+      </Appearance>
+      <Function ID="53"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="44">
+      <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278255615</BackgroundColor>
+      </Appearance>
+      <Function ID="54"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="47">
+      <WindowState Visible="True" X="171" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4294902015</BackgroundColor>
+      </Appearance>
+      <Function ID="51"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="50">
+      <WindowState Visible="True" X="342" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278190080</BackgroundColor>
+      </Appearance>
+      <Function ID="48"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="41">
+      <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278255360</BackgroundColor>
+      </Appearance>
+      <Function ID="47"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="48">
+      <WindowState Visible="True" X="0" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278190335</BackgroundColor>
+      </Appearance>
+      <Function ID="46"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="51">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4294901760</BackgroundColor>
+      </Appearance>
+      <Function ID="45"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="46">
+      <WindowState Visible="True" X="85" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4288217343</BackgroundColor>
+      </Appearance>
+      <Function ID="52"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="45">
+      <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4294967040</BackgroundColor>
+      </Appearance>
+      <Function ID="50"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="52">
+      <WindowState Visible="True" X="257" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4294967295</BackgroundColor>
+      </Appearance>
+      <Function ID="49"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 18" ID="17">
+     <WindowState Visible="True" X="119" Y="68" Width="428" Height="68"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>False</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="LEFT" ID="100">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="43"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="ALL" ID="37">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="55"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="RIGHT" ID="27">
+      <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="44"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="EVEN" ID="101">
+      <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="56"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="ODD" ID="102">
+      <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="57"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <Slider Caption="PAR Intensity" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="17" Y="102" Width="85" Height="359"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="103">
+      <Channel Fixture="10">0</Channel>
+      <Channel Fixture="11">0</Channel>
+      <Channel Fixture="12">0</Channel>
+      <Channel Fixture="13">0</Channel>
+      <Channel Fixture="14">0</Channel>
+      <Channel Fixture="15">0</Channel>
+     </Level>
+    </Slider>
+   </Frame>
+   <Frame Caption="Frame 34" ID="33">
+    <WindowState Visible="True" X="17" Y="531" Width="445" Height="274"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <SpeedDial Caption="" ID="15">
+     <WindowState Visible="True" X="17" Y="17" Width="411" Height="239"/>
+     <Visibility>644</Visibility>
+     <Time>567</Time>
+     <AbsoluteValue Minimum="0" Maximum="10000"/>
+     <Function FadeIn="0" FadeOut="0" Duration="5">16</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">18</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">19</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">28</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">29</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">34</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">35</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">36</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">37</Function>
+     <Function FadeIn="0" FadeOut="5" Duration="0">38</Function>
+     <Function FadeIn="0" FadeOut="5" Duration="0">40</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">93</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">105</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">106</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">107</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">108</Function>
+     <Input ID="1" Universe="2" Channel="10"/>
+    </SpeedDial>
+   </Frame>
+   <Button Caption="Speed BPM Trigger" ID="137">
+    <WindowState Visible="True" X="95" Y="223" Width="90" Height="90"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="110"/>
+    <Action Override="0" ForceLTP="0">Flash</Action>
+    <Input ID="0" Universe="0" Channel="530"/>
+   </Button>
+   <Clock Enable="False" Type="Clock" Caption="Clock 136" ID="135">
+    <WindowState Visible="True" X="17" Y="17" Width="228" Height="57"/>
+    <Appearance>
+     <Font>Roboto Condensed,28,-1,5,700,0,0,0,0,0,0,0,0,0,0,1</Font>
+    </Appearance>
+   </Clock>
+   <Frame Caption="Frame 12" ID="11">
+    <WindowState Visible="True" X="994" Y="514" Width="291" Height="291"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <SoloFrame Caption="Solo Frame 21" ID="20">
+     <WindowState Visible="True" X="102" Y="17" Width="171" Height="257"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>False</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Single strobe" ID="16">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="42"/>
+      <Action Override="0" ForceLTP="0">Flash</Action>
+     </Button>
+     <Button Caption="Nuclear" ID="14">
+      <WindowState Visible="True" X="85" Y="171" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="91"/>
+      <Action Override="1" ForceLTP="1">Flash</Action>
+     </Button>
+     <Button Caption="Medium" ID="13">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="23"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Fast" ID="12">
+      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="26"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="BPM" ID="21">
+      <WindowState Visible="True" X="0" Y="171" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="93"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Slow" ID="18">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="22"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <Slider Caption="Strobe intensity" ID="19" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="17" Y="17" Width="85" Height="257"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <SliderMode ValueDisplayStyle="Percentage">Submaster</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
+    </Slider>
+   </Frame>
+  </Frame>
+  <Frame Caption="PAR Color matrix">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1300" Height="810"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+   <SoloFrame Caption="Solo Frame 10" ID="84">
+    <WindowState Visible="True" X="102" Y="188" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="77">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="9"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="76">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="14"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="78">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="15"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR Right / Colors / Pink" ID="81">
+     <WindowState Visible="True" X="1028" Y="257" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="82">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="25"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="74">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="75">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="41"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="80">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="11"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="73">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="13"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="83">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="12"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="79">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="8"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <Label Caption="ODD" ID="128">
+    <WindowState Visible="True" X="0" Y="325" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <SoloFrame Caption="Solo Frame 10" ID="114">
+    <WindowState Visible="True" X="102" Y="257" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="104">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="74"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="105">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="76"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="103">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="71"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="112">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="72"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="107">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="77"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="113">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="75"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="111">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="68"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="108">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="69"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR Right / Colors / Pink" ID="110">
+     <WindowState Visible="True" X="1028" Y="257" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="106">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="70"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="109">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="73"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <Label Caption="LEFT" ID="97">
+    <WindowState Visible="True" X="0" Y="119" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="RIGHT" ID="98">
+    <WindowState Visible="True" X="0" Y="188" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="EVEN" ID="115">
+    <WindowState Visible="True" X="0" Y="257" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <SoloFrame Caption="Solo Frame 10" ID="127">
+    <WindowState Visible="True" X="102" Y="325" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="120">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="87"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="125">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="82"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="116">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="81"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="122">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="83"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="118">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="86"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="119">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="80"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="126">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="85"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="124">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="78"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="121">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="79"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="117">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="84"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="PAR Right / Colors / Pink" ID="123">
+     <WindowState Visible="True" X="1028" Y="257" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="Solo Frame 10" ID="72">
+    <WindowState Visible="True" X="102" Y="119" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="66">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="60">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="0"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="68">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="2"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="65">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="39"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="69">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="4"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="71">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="7"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="64">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="1"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="61">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="5"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="67">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="3"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="70">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="6"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <Label Caption="ALL" ID="96">
+    <WindowState Visible="True" X="0" Y="51" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <SoloFrame Caption="Solo Frame 10" ID="95">
+    <WindowState Visible="True" X="102" Y="51" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="88">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="59"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="87">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="67"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="94">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="66"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="90">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="60"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="85">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="65"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="89">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="64"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="92">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="61"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="93">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="63"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="86">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="62"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="91">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="58"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+  </Frame>
+  <Frame Caption="Logic">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+   <SoloFrame Caption="Solo Frame 26" ID="25">
+    <WindowState Visible="True" X="34" Y="119" Width="171" Height="85"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="QUAD / Sync rotation normal" ID="28">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="94"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="QUAD / Sync rotation inverted" ID="26">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="95"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <Button Caption="QUAD / Sync script" ID="29">
+    <WindowState Visible="True" X="222" Y="119" Width="85" Height="85"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="96"/>
+    <Action>Toggle</Action>
+    <Input ID="0" Universe="2" Channel="9"/>
+   </Button>
+   <Label Caption="Logic for for keeping the QUAD rotation speed in sync, either normally or inverted" ID="30">
+    <WindowState Visible="True" X="34" Y="68" Width="342" Height="51"/>
+   </Label>
+  </Frame>
+ </VirtualConsole>
+</Workspace>
