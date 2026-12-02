@@ -8,7 +8,7 @@
  </Creator>
  <Engine Autostart="111">
   <InputOutputMap>
-   <BeatGenerator BeatType="Audio" BPM="122"/>
+   <BeatGenerator BeatType="Audio" BPM="238"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A80146" Password=""/>
    <Universe Name="Universe 1" ID="0">
     <Input Plugin="OSC" Name="100.93.118.60" UID="" Line="0"/>
@@ -2151,7 +2151,7 @@
    <Appearance>
     <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    </Appearance>
-   <WindowState Visible="True" X="0" Y="0" Width="1300" Height="815"/>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
    <AllowResize>False</AllowResize>
    <ShowHeader>False</ShowHeader>
    <ShowEnableButton>True</ShowEnableButton>
@@ -2775,7 +2775,7 @@
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
+    <Collapsed>True</Collapsed>
     <Disabled>False</Disabled>
     <Button Caption="RW" ID="161">
      <WindowState Visible="True" X="102" Y="394" Width="85" Height="85"/>
@@ -2954,16 +2954,17 @@
     </Button>
    </Frame>
   </Frame>
-  <Frame Caption="PAR Color matrix">
+  <Frame Caption="PAR Color logic">
    <Appearance>
     <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    </Appearance>
-   <WindowState Visible="True" X="0" Y="0" Width="1300" Height="810"/>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
    <AllowResize>False</AllowResize>
    <ShowHeader>False</ShowHeader>
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
+   <PIN>AwKb3Fc2L396</PIN>
    <Button Caption="PAR / Quick presets / All black" ID="143">
     <WindowState Visible="True" X="788" Y="445" Width="97" Height="97"/>
     <Appearance>
@@ -3467,7 +3468,7 @@
     </Appearance>
    </Label>
   </Frame>
-  <Frame Caption="Logic">
+  <Frame Caption="QUAD Sync logic">
    <Appearance>
     <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    </Appearance>
@@ -3477,6 +3478,7 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
+   <PIN>AwKb3Fc2L396</PIN>
    <SoloFrame Caption="Solo Frame 26" ID="25">
     <WindowState Visible="True" X="34" Y="119" Width="171" Height="85"/>
     <AllowResize>True</AllowResize>
