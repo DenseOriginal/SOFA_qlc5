@@ -6,7 +6,8 @@ from pythonosc import udp_client
 BAUD_RATE = 115200
 OSC_IP = "127.0.0.1"
 OSC_PORT = 7700
-OSC_ADDRESS = "/espnow/button4"
+OSC_ADDRESS_PRESSED = "/big_red_button/pressed"
+OSC_ADDRESS_RELEASED = "/big_red_button/released"
 PROBE_TIMEOUT_S = 1.6
 
 osc_client = udp_client.SimpleUDPClient(OSC_IP, OSC_PORT)
@@ -75,7 +76,7 @@ def read_node_loop(port: str, role: str):
         ser.rts = False
         ser.reset_input_buffer()
         print(
-            f"Connected to {port} (role={role}) -> {OSC_IP}:{OSC_PORT}{OSC_ADDRESS}",
+            f"Connected to {port} (role={role}) -> {OSC_IP}:{OSC_PORT}",
             flush=True,
         )
         while True:
@@ -87,8 +88,10 @@ def read_node_loop(port: str, role: str):
                 continue
             val = parse_button_state(line)
             if val is not None:
-                osc_client.send_message(OSC_ADDRESS, val)
-                print(f"Sent {OSC_ADDRESS} {val}", flush=True)
+                address = OSC_ADDRESS_PRESSED if val == 1 else OSC_ADDRESS_RELEASED
+                osc_client.send_message(address, 1)
+                osc_client.send_message(address, 0)
+                print(f"Sent {address}", flush=True)
             elif not line.startswith("DBG:"):
                 print(f"RX: {line}", flush=True)
 
