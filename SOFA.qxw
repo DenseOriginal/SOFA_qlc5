@@ -8,7 +8,7 @@
  </Creator>
  <Engine Autostart="111">
   <InputOutputMap>
-   <BeatGenerator BeatType="Audio" BPM="231"/>
+   <BeatGenerator BeatType="Audio" BPM="162"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A80146" Password=""/>
    <Universe Name="Universe 1" ID="0">
     <Input Plugin="OSC" Name="100.93.118.60" UID="" Line="0"/>
@@ -329,6 +329,7 @@
   <Palette ID="14" Type="Shutter" Name="PAR Strobe fast" Value="15,95"/>
   <Palette ID="15" Type="Shutter" Name="PAR Strobe off" Value="7,0"/>
   <Palette ID="16" Type="Dimmer" Name="PAR Flash intensity" Value="255"/>
+  <Palette ID="17" Type="Dimmer" Name="Strobe / Big red button intensity" Value="255"/>
   <Function ID="0" Type="Scene" Name="PAR Left / Colors / Red" Path="PAR/PAR Left/Colors">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureGroup ID="0"/>
@@ -2131,6 +2132,11 @@
    <FixtureVal ID="1">0,255</FixtureVal>
    <FixtureVal ID="2">0,255</FixtureVal>
   </Function>
+  <Function ID="139" Type="Scene" Name="Atomic strobe / Medium (Copy)" Path="Atomic Strobe/For big red button">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">2,143</FixtureVal>
+   <Palette ID="17"/>
+  </Function>
   <Function ID="140" Type="Script" Name="Big red button trigger" Path="Big red button" Version="2">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
@@ -2198,15 +2204,15 @@
   </Function>
   <Function ID="148" Type="Scene" Name="Trigger Strobe fast" Path="Big red button/Effects">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="20">0,26</FixtureVal>
+   <FixtureVal ID="20">0,153</FixtureVal>
   </Function>
   <Function ID="149" Type="Scene" Name="Trigger Strobe medium" Path="Big red button/Effects">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="20">0,23</FixtureVal>
+   <FixtureVal ID="20">0,139</FixtureVal>
   </Function>
   <Function ID="150" Type="Scene" Name="Trigger Strobe slow" Path="Big red button/Effects">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="20">0,22</FixtureVal>
+   <FixtureVal ID="20">0,154</FixtureVal>
   </Function>
   <Function ID="151" Type="Scene" Name="Trigger Flash dimmer" Path="Big red button/Effects">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2215,6 +2221,16 @@
   <Function ID="152" Type="Scene" Name="Trigger Flash white" Path="Big red button/Effects">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="20">0,40</FixtureVal>
+  </Function>
+  <Function ID="153" Type="Scene" Name="Atomic strobe / Fast (Copy)" Path="Atomic Strobe/For big red button">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">2,227</FixtureVal>
+   <Palette ID="17"/>
+  </Function>
+  <Function ID="154" Type="Scene" Name="Atomic strobe / Slow (Copy)" Path="Atomic Strobe/For big red button">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">2,60</FixtureVal>
+   <Palette ID="17"/>
   </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -2260,53 +2276,36 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <Frame Caption="Frame 145" ID="144">
-    <Appearance>
-     <ForegroundColor>4294915071</ForegroundColor>
-     <BackgroundImage>QLC Images/SOFA Frame.png</BackgroundImage>
-    </Appearance>
-    <WindowState Visible="True" X="17" Y="17" Width="359" Height="479" Z="1"/>
+   <Frame Caption="Frame 34" ID="33">
+    <WindowState Visible="True" X="17" Y="514" Width="359" Height="291" Z="1"/>
     <AllowResize>True</AllowResize>
     <ShowHeader>False</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Clock Enable="False" Type="Clock" Caption="Clock 136" ID="135">
-     <WindowState Visible="True" X="188" Y="102" Width="154" Height="85"/>
-     <Appearance>
-      <Font>Ubuntu,20,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium</Font>
-     </Appearance>
-    </Clock>
-    <Label Caption="SOFA Light console" ID="146">
-     <WindowState Visible="True" X="17" Y="17" Width="325" Height="68"/>
-     <Appearance>
-      <Font>Ubuntu,24,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-     </Appearance>
-    </Label>
-    <Button Caption="Blackout" ID="141">
-     <WindowState Visible="True" X="17" Y="102" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="4294967295"/>
-     <Action>Blackout</Action>
-    </Button>
-    <Button Caption="Stop all strobe" ID="145">
-     <WindowState Visible="True" X="102" Y="102" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="117"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Disable big red button" ID="181">
-     <WindowState Visible="True" X="17" Y="188" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="143"/>
-     <Action>Toggle</Action>
-    </Button>
+    <SpeedDial Caption="" ID="15">
+     <WindowState Visible="True" X="17" Y="17" Width="325" Height="257"/>
+     <Visibility>644</Visibility>
+     <Time>513</Time>
+     <AbsoluteValue Minimum="0" Maximum="10000"/>
+     <Function FadeIn="0" FadeOut="0" Duration="5">16</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">18</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">19</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">28</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">29</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">34</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">35</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">36</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">37</Function>
+     <Function FadeIn="0" FadeOut="5" Duration="0">38</Function>
+     <Function FadeIn="0" FadeOut="5" Duration="0">40</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">93</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">105</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">106</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">107</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">108</Function>
+     <Input ID="1" Universe="2" Channel="10"/>
+    </SpeedDial>
    </Frame>
    <SoloFrame Caption="QUAD Colors" ID="147">
     <WindowState Visible="True" X="394" Y="17" Width="308" Height="548" Z="1"/>
@@ -2315,49 +2314,13 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>True</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="RW" ID="161">
-     <WindowState Visible="True" X="102" Y="394" Width="85" Height="85"/>
+    <Button Caption="BG" ID="151">
+     <WindowState Visible="True" X="17" Y="137" Width="85" Height="85"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/RW.png</BackgroundImage>
+      <BackgroundImage>QLC Images/QUAD Images/GB.png</BackgroundImage>
      </Appearance>
-     <Function ID="130"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="W" ID="162">
-     <WindowState Visible="True" X="188" Y="394" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/W.png</BackgroundImage>
-     </Appearance>
-     <Function ID="127"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="RGBW" ID="159">
-     <WindowState Visible="True" X="188" Y="308" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/RGBW.png</BackgroundImage>
-     </Appearance>
-     <Function ID="138"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="RG" ID="157">
-     <WindowState Visible="True" X="17" Y="308" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/RG.png</BackgroundImage>
-     </Appearance>
-     <Function ID="128"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="RGW" ID="160">
-     <WindowState Visible="True" X="17" Y="394" Width="85" Height="85"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/RGW.png</BackgroundImage>
-     </Appearance>
-     <Function ID="135"/>
+     <Function ID="131"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="RGB" ID="158">
@@ -2369,22 +2332,31 @@
      <Function ID="134"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="BG" ID="151">
-     <WindowState Visible="True" X="17" Y="137" Width="85" Height="85"/>
+    <Button Caption="RGW" ID="160">
+     <WindowState Visible="True" X="17" Y="394" Width="85" Height="85"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/GB.png</BackgroundImage>
+      <BackgroundImage>QLC Images/QUAD Images/RGW.png</BackgroundImage>
      </Appearance>
-     <Function ID="131"/>
+     <Function ID="135"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="G" ID="150">
-     <WindowState Visible="True" X="188" Y="51" Width="85" Height="85"/>
+    <Button Caption="RG" ID="157">
+     <WindowState Visible="True" X="17" Y="308" Width="85" Height="85"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/G.png</BackgroundImage>
+      <BackgroundImage>QLC Images/QUAD Images/RG.png</BackgroundImage>
      </Appearance>
-     <Function ID="125"/>
+     <Function ID="128"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="RGBW" ID="159">
+     <WindowState Visible="True" X="188" Y="308" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+      <BackgroundImage>QLC Images/QUAD Images/RGBW.png</BackgroundImage>
+     </Appearance>
+     <Function ID="138"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="RB" ID="155">
@@ -2396,13 +2368,31 @@
      <Function ID="129"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="RBW" ID="156">
-     <WindowState Visible="True" X="188" Y="222" Width="85" Height="85"/>
+    <Button Caption="G" ID="150">
+     <WindowState Visible="True" X="188" Y="51" Width="85" Height="85"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/QUAD Images/RBW.png</BackgroundImage>
+      <BackgroundImage>QLC Images/QUAD Images/G.png</BackgroundImage>
      </Appearance>
-     <Function ID="136"/>
+     <Function ID="125"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="W" ID="162">
+     <WindowState Visible="True" X="188" Y="394" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+      <BackgroundImage>QLC Images/QUAD Images/W.png</BackgroundImage>
+     </Appearance>
+     <Function ID="127"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="RW" ID="161">
+     <WindowState Visible="True" X="102" Y="394" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+      <BackgroundImage>QLC Images/QUAD Images/RW.png</BackgroundImage>
+     </Appearance>
+     <Function ID="130"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="R" ID="154">
@@ -2412,6 +2402,15 @@
       <BackgroundImage>QLC Images/QUAD Images/R.png</BackgroundImage>
      </Appearance>
      <Function ID="124"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="RBW" ID="156">
+     <WindowState Visible="True" X="188" Y="222" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+      <BackgroundImage>QLC Images/QUAD Images/RBW.png</BackgroundImage>
+     </Appearance>
+     <Function ID="136"/>
      <Action>Toggle</Action>
     </Button>
     <Button Caption="BW" ID="149">
@@ -2460,37 +2459,6 @@
     <Action Override="0" ForceLTP="0">Flash</Action>
     <Input ID="0" Universe="0" Channel="530"/>
    </Button>
-   <Frame Caption="Frame 34" ID="33">
-    <WindowState Visible="True" X="17" Y="514" Width="359" Height="291" Z="1"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>False</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <SpeedDial Caption="" ID="15">
-     <WindowState Visible="True" X="17" Y="17" Width="325" Height="257"/>
-     <Visibility>644</Visibility>
-     <Time>513</Time>
-     <AbsoluteValue Minimum="0" Maximum="10000"/>
-     <Function FadeIn="0" FadeOut="0" Duration="5">16</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="5">18</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="5">19</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">28</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">29</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">34</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">35</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">36</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="5">37</Function>
-     <Function FadeIn="0" FadeOut="5" Duration="0">38</Function>
-     <Function FadeIn="0" FadeOut="5" Duration="0">40</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="5">93</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="6">105</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="4">106</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="4">107</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="4">108</Function>
-     <Input ID="1" Universe="2" Channel="10"/>
-    </SpeedDial>
-   </Frame>
    <Frame Caption="Frame 33" ID="32">
     <WindowState Visible="True" X="394" Y="34" Width="308" Height="462"/>
     <AllowResize>True</AllowResize>
@@ -2498,48 +2466,6 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <SoloFrame Caption="Solo Frame 24" ID="23">
-     <WindowState Visible="True" X="119" Y="34" Width="171" Height="257" Z="1"/>
-     <AllowResize>True</AllowResize>
-     <ShowHeader>False</ShowHeader>
-     <ShowEnableButton>True</ShowEnableButton>
-     <Collapsed>False</Collapsed>
-     <Disabled>False</Disabled>
-     <Button Caption="Rotation Inverted" ID="22">
-      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="95"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Sound rotation" ID="24">
-      <WindowState Visible="True" X="85" Y="171" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="97"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Rotation Symmetric" ID="8">
-      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="94"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Slider Caption="Rotation speed" ID="0" WidgetStyle="Slider" InvertedAppearance="false">
-      <WindowState Visible="True" X="0" Y="0" Width="85" Height="257"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
-      <Level LowLimit="134" HighLimit="245" Value="245">
-       <Channel Fixture="1">1</Channel>
-      </Level>
-     </Slider>
-    </SoloFrame>
     <SoloFrame Caption="Solo Frame 36" ID="35">
      <WindowState Visible="True" X="17" Y="137" Width="85" Height="257"/>
      <AllowResize>True</AllowResize>
@@ -2569,6 +2495,48 @@
        <BackgroundColor>4282664004</BackgroundColor>
       </Appearance>
       <Function ID="99"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 24" ID="23">
+     <WindowState Visible="True" X="119" Y="34" Width="171" Height="257" Z="1"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Sound rotation" ID="24">
+      <WindowState Visible="True" X="85" Y="171" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="97"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Rotation Symmetric" ID="8">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="94"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Slider Caption="Rotation speed" ID="0" WidgetStyle="Slider" InvertedAppearance="false">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="257"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+      <Level LowLimit="134" HighLimit="245" Value="245">
+       <Channel Fixture="1">1</Channel>
+      </Level>
+     </Slider>
+     <Button Caption="Rotation Inverted" ID="22">
+      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="95"/>
       <Action>Toggle</Action>
      </Button>
     </SoloFrame>
@@ -2669,88 +2637,6 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <SoloFrame Caption="Solo Frame 8" ID="7">
-     <WindowState Visible="True" X="119" Y="462" Width="171" Height="85"/>
-     <AllowResize>True</AllowResize>
-     <ShowHeader>False</ShowHeader>
-     <ShowEnableButton>True</ShowEnableButton>
-     <Collapsed>False</Collapsed>
-     <Disabled>False</Disabled>
-     <Button Caption="Flash white (BPM)" ID="4">
-      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-       <BackgroundImage>QLC Images/Flash effect BPM.png</BackgroundImage>
-      </Appearance>
-      <Function ID="19"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Flash dimmer (BPM)" ID="3">
-      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-       <BackgroundImage>QLC Images/Flash effect BPM.png</BackgroundImage>
-      </Appearance>
-      <Function ID="18"/>
-      <Action>Toggle</Action>
-     </Button>
-    </SoloFrame>
-    <SoloFrame Caption="Solo Frame 44" ID="43">
-     <WindowState Visible="True" X="291" Y="377" Width="257" Height="171"/>
-     <AllowResize>True</AllowResize>
-     <ShowHeader>False</ShowHeader>
-     <ShowEnableButton>True</ShowEnableButton>
-     <Collapsed>False</Collapsed>
-     <Disabled>False</Disabled>
-     <Button Caption="Random" ID="58">
-      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="34"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Even-Odd" ID="55">
-      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="29"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Waves out" ID="59">
-      <WindowState Visible="True" X="171" Y="85" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="37"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Random (Negative)" ID="57">
-      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="35"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="One by one" ID="56">
-      <WindowState Visible="True" X="171" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="36"/>
-      <Action>Toggle</Action>
-     </Button>
-     <Button Caption="Alternate Left-Right" ID="54">
-      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
-      <Appearance>
-       <BackgroundColor>4282664004</BackgroundColor>
-      </Appearance>
-      <Function ID="28"/>
-      <Action>Toggle</Action>
-     </Button>
-    </SoloFrame>
     <SoloFrame Caption="Solo Frame 10" ID="53">
      <WindowState Visible="True" X="119" Y="137" Width="428" Height="222"/>
      <AllowResize>True</AllowResize>
@@ -2766,20 +2652,20 @@
       <Function ID="54"/>
       <Action>Toggle</Action>
      </Button>
-     <Button Caption="" ID="50">
-      <WindowState Visible="True" X="342" Y="68" Width="85" Height="68"/>
-      <Appearance>
-       <BackgroundColor>4278190080</BackgroundColor>
-      </Appearance>
-      <Function ID="48"/>
-      <Action>Toggle</Action>
-     </Button>
      <Button Caption="" ID="49">
       <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
       <Appearance>
        <BackgroundColor>4294940928</BackgroundColor>
       </Appearance>
       <Function ID="53"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="" ID="50">
+      <WindowState Visible="True" X="342" Y="68" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4278190080</BackgroundColor>
+      </Appearance>
+      <Function ID="48"/>
       <Action>Toggle</Action>
      </Button>
      <Button Caption="Rainbow" ID="130">
@@ -2875,80 +2761,85 @@
       <Action>Toggle</Action>
      </Button>
     </SoloFrame>
-    <Button Caption="PAR All / Effects / Flash dimmer (Immidiate)" ID="139">
-     <WindowState Visible="True" X="137" Y="411" Width="34" Height="34"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="116"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="7"/>
-    </Button>
-    <Slider Caption="Intensity" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="17" Y="102" Width="85" Height="257"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255">
-      <Channel Fixture="10">0</Channel>
-      <Channel Fixture="11">0</Channel>
-      <Channel Fixture="12">0</Channel>
-      <Channel Fixture="13">0</Channel>
-      <Channel Fixture="14">0</Channel>
-      <Channel Fixture="15">0</Channel>
-     </Level>
-    </Slider>
-    <SoloFrame Caption="Solo Frame 18" ID="17">
-     <WindowState Visible="True" X="119" Y="68" Width="428" Height="68"/>
+    <SoloFrame Caption="Solo Frame 8" ID="7">
+     <WindowState Visible="True" X="119" Y="462" Width="171" Height="85"/>
      <AllowResize>True</AllowResize>
      <ShowHeader>False</ShowHeader>
-     <ShowEnableButton>False</ShowEnableButton>
+     <ShowEnableButton>True</ShowEnableButton>
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
-     <Button Caption="LEFT" ID="100">
-      <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Button Caption="Flash white (BPM)" ID="4">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
       <Appearance>
        <BackgroundColor>4282664004</BackgroundColor>
-       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+       <BackgroundImage>QLC Images/Flash effect BPM.png</BackgroundImage>
       </Appearance>
-      <Function ID="43"/>
+      <Function ID="19"/>
       <Action>Toggle</Action>
      </Button>
-     <Button Caption="ALL" ID="37">
-      <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Button Caption="Flash dimmer (BPM)" ID="3">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
       <Appearance>
        <BackgroundColor>4282664004</BackgroundColor>
-       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+       <BackgroundImage>QLC Images/Flash effect BPM.png</BackgroundImage>
       </Appearance>
-      <Function ID="55"/>
+      <Function ID="18"/>
       <Action>Toggle</Action>
      </Button>
-     <Button Caption="RIGHT" ID="27">
-      <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+    </SoloFrame>
+    <SoloFrame Caption="Solo Frame 44" ID="43">
+     <WindowState Visible="True" X="291" Y="377" Width="257" Height="171"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="Even-Odd" ID="55">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="85"/>
       <Appearance>
        <BackgroundColor>4282664004</BackgroundColor>
-       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
       </Appearance>
-      <Function ID="44"/>
+      <Function ID="29"/>
       <Action>Toggle</Action>
      </Button>
-     <Button Caption="EVEN" ID="101">
-      <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Button Caption="Waves out" ID="59">
+      <WindowState Visible="True" X="171" Y="85" Width="85" Height="85"/>
       <Appearance>
        <BackgroundColor>4282664004</BackgroundColor>
-       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
       </Appearance>
-      <Function ID="56"/>
+      <Function ID="37"/>
       <Action>Toggle</Action>
      </Button>
-     <Button Caption="ODD" ID="102">
-      <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Button Caption="Random (Negative)" ID="57">
+      <WindowState Visible="True" X="85" Y="85" Width="85" Height="85"/>
       <Appearance>
        <BackgroundColor>4282664004</BackgroundColor>
-       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
       </Appearance>
-      <Function ID="57"/>
+      <Function ID="35"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="One by one" ID="56">
+      <WindowState Visible="True" X="171" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="36"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Alternate Left-Right" ID="54">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="28"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="Random" ID="58">
+      <WindowState Visible="True" X="0" Y="85" Width="85" Height="85"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+      </Appearance>
+      <Function ID="34"/>
       <Action>Toggle</Action>
      </Button>
     </SoloFrame>
@@ -2993,6 +2884,83 @@
      <Action>Toggle</Action>
      <Input ID="0" Universe="2" Channel="8"/>
     </Button>
+    <Button Caption="PAR All / Effects / Flash dimmer (Immidiate)" ID="139">
+     <WindowState Visible="True" X="137" Y="411" Width="34" Height="34"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="116"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="7"/>
+    </Button>
+    <Slider Caption="Intensity" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="17" Y="102" Width="85" Height="257"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255">
+      <Channel Fixture="10">0</Channel>
+      <Channel Fixture="11">0</Channel>
+      <Channel Fixture="12">0</Channel>
+      <Channel Fixture="13">0</Channel>
+      <Channel Fixture="14">0</Channel>
+      <Channel Fixture="15">0</Channel>
+     </Level>
+    </Slider>
+    <SoloFrame Caption="Solo Frame 18" ID="17">
+     <WindowState Visible="True" X="119" Y="68" Width="428" Height="68"/>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>False</ShowHeader>
+     <ShowEnableButton>False</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="ODD" ID="102">
+      <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="57"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="ALL" ID="37">
+      <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="55"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="LEFT" ID="100">
+      <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="43"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="RIGHT" ID="27">
+      <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="44"/>
+      <Action>Toggle</Action>
+     </Button>
+     <Button Caption="EVEN" ID="101">
+      <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+      <Appearance>
+       <BackgroundColor>4282664004</BackgroundColor>
+       <Font>Ubuntu,12,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+      </Appearance>
+      <Function ID="56"/>
+      <Action>Toggle</Action>
+     </Button>
+    </SoloFrame>
     <Button Caption="Red-Blue Right-Left" ID="136">
      <WindowState Visible="True" X="462" Y="291" Width="85" Height="68" Z="1"/>
      <Appearance>
@@ -3018,15 +2986,6 @@
      </Appearance>
      <Function ID="20"/>
      <Action>Toggle</Action>
-    </Button>
-    <Button Caption="Flash dimmer" ID="42">
-     <WindowState Visible="True" X="119" Y="377" Width="85" Height="85" Z="1"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-      <BackgroundImage>QLC Images/Flash effect.png</BackgroundImage>
-     </Appearance>
-     <Function ID="38"/>
-     <Action Override="0" ForceLTP="0">Flash</Action>
     </Button>
     <Frame Caption="Frame 133" ID="132">
      <WindowState Visible="True" X="119" Y="17" Width="428" Height="51"/>
@@ -3063,6 +3022,15 @@
       <Action>Toggle</Action>
      </Button>
     </Frame>
+    <Button Caption="Flash dimmer" ID="42">
+     <WindowState Visible="True" X="119" Y="377" Width="85" Height="85" Z="1"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+      <BackgroundImage>QLC Images/Flash effect.png</BackgroundImage>
+     </Appearance>
+     <Function ID="38"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+    </Button>
    </Frame>
    <Frame Caption="Big red button logic" ID="196">
     <WindowState Visible="True" X="34" Y="308" Width="308" Height="171"/>
@@ -3098,6 +3066,54 @@
      <Action>Toggle</Action>
     </Button>
    </Frame>
+   <Frame Caption="Frame 145" ID="144">
+    <Appearance>
+     <ForegroundColor>4294915071</ForegroundColor>
+     <BackgroundImage>QLC Images/SOFA Frame.png</BackgroundImage>
+    </Appearance>
+    <WindowState Visible="True" X="17" Y="17" Width="359" Height="479" Z="1"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Blackout" ID="141">
+     <WindowState Visible="True" X="17" Y="102" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="4294967295"/>
+     <Action>Blackout</Action>
+    </Button>
+    <Button Caption="Disable big red button" ID="181">
+     <WindowState Visible="True" X="17" Y="188" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="143"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Stop all strobe" ID="145">
+     <WindowState Visible="True" X="102" Y="102" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="117"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Label Caption="SOFA Light console" ID="146">
+     <WindowState Visible="True" X="17" Y="17" Width="325" Height="68"/>
+     <Appearance>
+      <Font>Ubuntu,24,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+     </Appearance>
+    </Label>
+    <Clock Enable="False" Type="Clock" Caption="Clock 136" ID="135">
+     <WindowState Visible="True" X="188" Y="102" Width="154" Height="85"/>
+     <Appearance>
+      <Font>Ubuntu,20,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium</Font>
+     </Appearance>
+    </Clock>
+   </Frame>
   </Frame>
   <Frame Caption="PAR Color logic">
    <Appearance>
@@ -3109,7 +3125,7 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <PIN>AwKt6mEAGUlM</PIN>
+   <PIN>AwJEA4jp8KCl</PIN>
    <Button Caption="PAR / Quick presets / All black" ID="143">
     <WindowState Visible="True" X="788" Y="445" Width="97" Height="97"/>
     <Appearance>
@@ -3125,38 +3141,6 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="" ID="112">
-     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4288217343</BackgroundColor>
-     </Appearance>
-     <Function ID="72"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="113">
-     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294901760</BackgroundColor>
-     </Appearance>
-     <Function ID="75"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="107">
-     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294967040</BackgroundColor>
-     </Appearance>
-     <Function ID="77"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="111">
-     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4278190080</BackgroundColor>
-     </Appearance>
-     <Function ID="68"/>
-     <Action>Toggle</Action>
-    </Button>
     <Button Caption="" ID="108">
      <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
      <Appearance>
@@ -3211,6 +3195,156 @@
       <BackgroundColor>4294940928</BackgroundColor>
      </Appearance>
      <Function ID="73"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="112">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="72"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="113">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="75"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="107">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="77"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="111">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="68"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <Label Caption="ODD" ID="128">
+    <WindowState Visible="True" X="0" Y="325" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="LEFT" ID="97">
+    <WindowState Visible="True" X="0" Y="119" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="RIGHT" ID="98">
+    <WindowState Visible="True" X="0" Y="188" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="EVEN" ID="115">
+    <WindowState Visible="True" X="0" Y="257" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <Label Caption="ALL" ID="96">
+    <WindowState Visible="True" X="0" Y="51" Width="102" Height="68"/>
+    <Appearance>
+     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
+    </Appearance>
+   </Label>
+   <SoloFrame Caption="Solo Frame 10" ID="95">
+    <WindowState Visible="True" X="102" Y="51" Width="857" Height="68"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="" ID="86">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="62"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="88">
+     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190335</BackgroundColor>
+     </Appearance>
+     <Function ID="59"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="90">
+     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255615</BackgroundColor>
+     </Appearance>
+     <Function ID="60"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="87">
+     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="67"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="94">
+     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="66"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="85">
+     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="65"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="89">
+     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="64"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="92">
+     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="61"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="93">
+     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4294940928</BackgroundColor>
+     </Appearance>
+     <Function ID="63"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="" ID="91">
+     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4278190080</BackgroundColor>
+     </Appearance>
+     <Function ID="58"/>
      <Action>Toggle</Action>
     </Button>
    </SoloFrame>
@@ -3309,6 +3443,14 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <Button Caption="" ID="83">
+     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
+     <Appearance>
+      <BackgroundColor>4288217343</BackgroundColor>
+     </Appearance>
+     <Function ID="12"/>
+     <Action>Toggle</Action>
+    </Button>
     <Button Caption="" ID="77">
      <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
      <Appearance>
@@ -3381,138 +3523,12 @@
      <Function ID="13"/>
      <Action>Toggle</Action>
     </Button>
-    <Button Caption="" ID="83">
-     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4288217343</BackgroundColor>
-     </Appearance>
-     <Function ID="12"/>
-     <Action>Toggle</Action>
-    </Button>
     <Button Caption="" ID="79">
      <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
      <Appearance>
       <BackgroundColor>4294901760</BackgroundColor>
      </Appearance>
      <Function ID="8"/>
-     <Action>Toggle</Action>
-    </Button>
-   </SoloFrame>
-   <Label Caption="RIGHT" ID="98">
-    <WindowState Visible="True" X="0" Y="188" Width="102" Height="68"/>
-    <Appearance>
-     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-    </Appearance>
-   </Label>
-   <Label Caption="LEFT" ID="97">
-    <WindowState Visible="True" X="0" Y="119" Width="102" Height="68"/>
-    <Appearance>
-     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-    </Appearance>
-   </Label>
-   <Label Caption="ODD" ID="128">
-    <WindowState Visible="True" X="0" Y="325" Width="102" Height="68"/>
-    <Appearance>
-     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-    </Appearance>
-   </Label>
-   <Label Caption="EVEN" ID="115">
-    <WindowState Visible="True" X="0" Y="257" Width="102" Height="68"/>
-    <Appearance>
-     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-    </Appearance>
-   </Label>
-   <Label Caption="ALL" ID="96">
-    <WindowState Visible="True" X="0" Y="51" Width="102" Height="68"/>
-    <Appearance>
-     <Font>Ubuntu,16,-1,5,700,0,0,0,0,0,0,0,0,0,0,1,Bold</Font>
-    </Appearance>
-   </Label>
-   <SoloFrame Caption="Solo Frame 10" ID="95">
-    <WindowState Visible="True" X="102" Y="51" Width="857" Height="68"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>False</ShowHeader>
-    <ShowEnableButton>True</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="" ID="94">
-     <WindowState Visible="True" X="771" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="66"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="86">
-     <WindowState Visible="True" X="514" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4288217343</BackgroundColor>
-     </Appearance>
-     <Function ID="62"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="88">
-     <WindowState Visible="True" X="428" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4278190335</BackgroundColor>
-     </Appearance>
-     <Function ID="59"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="90">
-     <WindowState Visible="True" X="342" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4278255615</BackgroundColor>
-     </Appearance>
-     <Function ID="60"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="87">
-     <WindowState Visible="True" X="171" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294967040</BackgroundColor>
-     </Appearance>
-     <Function ID="67"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="85">
-     <WindowState Visible="True" X="0" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294901760</BackgroundColor>
-     </Appearance>
-     <Function ID="65"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="89">
-     <WindowState Visible="True" X="599" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294902015</BackgroundColor>
-     </Appearance>
-     <Function ID="64"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="92">
-     <WindowState Visible="True" X="257" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4278255360</BackgroundColor>
-     </Appearance>
-     <Function ID="61"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="93">
-     <WindowState Visible="True" X="85" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4294940928</BackgroundColor>
-     </Appearance>
-     <Function ID="63"/>
-     <Action>Toggle</Action>
-    </Button>
-    <Button Caption="" ID="91">
-     <WindowState Visible="True" X="685" Y="0" Width="85" Height="68"/>
-     <Appearance>
-      <BackgroundColor>4278190080</BackgroundColor>
-     </Appearance>
-     <Function ID="58"/>
      <Action>Toggle</Action>
     </Button>
    </SoloFrame>
@@ -3623,7 +3639,10 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <PIN>AwLuqSJDWgoP</PIN>
+   <PIN>AwLIjwRlfCwp</PIN>
+   <Label Caption="Logic for for keeping the QUAD rotation speed in sync, either normally or inverted" ID="30">
+    <WindowState Visible="True" X="34" Y="68" Width="342" Height="51"/>
+   </Label>
    <SoloFrame Caption="Solo Frame 26" ID="25">
     <WindowState Visible="True" X="34" Y="119" Width="171" Height="85"/>
     <AllowResize>True</AllowResize>
@@ -3648,9 +3667,6 @@
      <Action>Toggle</Action>
     </Button>
    </SoloFrame>
-   <Label Caption="Logic for for keeping the QUAD rotation speed in sync, either normally or inverted" ID="30">
-    <WindowState Visible="True" X="34" Y="68" Width="342" Height="51"/>
-   </Label>
    <Button Caption="QUAD / Sync script" ID="29">
     <WindowState Visible="True" X="222" Y="119" Width="85" Height="85"/>
     <Appearance>
@@ -3732,6 +3748,38 @@
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Function ID="143"/>
+     <Action>Toggle</Action>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="Solo Frame 141" ID="140">
+    <WindowState Visible="True" X="17" Y="394" Width="205" Height="291"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>False</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Atomic strobe / Slow (Copy)" ID="164">
+     <WindowState Visible="True" X="102" Y="188" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="154"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Atomic strobe / Medium (Copy)" ID="163">
+     <WindowState Visible="True" X="102" Y="102" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="139"/>
+     <Action>Toggle</Action>
+    </Button>
+    <Button Caption="Atomic strobe / Fast (Copy)" ID="142">
+     <WindowState Visible="True" X="102" Y="17" Width="85" Height="85"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="153"/>
      <Action>Toggle</Action>
     </Button>
    </SoloFrame>
